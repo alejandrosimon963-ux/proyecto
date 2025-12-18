@@ -1,0 +1,95 @@
+body {
+	font: 12px Arial, Tahoma, Verdana, sans-serif;
+	background-image: url(../images/abstract-computer-technology-background-with-circuit-board-and-circle-tech-illustration-vector.jpg);
+}
+
+ img#inicio{
+        height: 410px;
+        width: 1800px;
+    }
+    #entrada{
+        height: 200px;
+        width: 560px; ;
+    }
+ #fila1{
+            width:600px ;
+            height: 600px;
+        }
+        #fila2{
+            width: 600px;
+            height: 600px;
+        }
+		#fila3{
+			width: 600;
+			height: 600;
+		}
+		#extra{
+			width: 700;
+			height: 500px;
+		}
+#periodico{
+	width: 85;
+}
+/* DIV CONTENEDOR GENERAL */
+#wrapper {
+	width: 100%;
+	margin: auto;
+}
+#logo{
+	left: 300px;
+}
+/* Header
+-----------------------------------------------------------------------------*/
+#header {
+	height: 150px;
+	/* background: #FFE680; */
+	text-align: left;
+}
+
+
+/* Middle
+-----------------------------------------------------------------------------*/
+#middle {
+	width: 100%;
+    /* background-color: grey;  */
+    overflow: auto;
+}
+
+#content {
+    /*Si no asociamos anchura al content intenta coger el 100% y se coloca en una línea diferente a la del #sideRight*/
+	width: 100%;
+	float: left;
+    background-image: url(../images/images.jpg);
+    padding: 10px;  
+	background-repeat: repeat-y;
+	background-size: cover;
+}
+
+#sideRight {
+	float: left;
+	width: 150px;	
+	/* background: #FFACAA; */
+}
+
+/* Footer
+-----------------------------------------------------------------------------*/
+#footer {
+    /* float: left;
+	clear: left; */
+	height: 60px;
+	background: #8f8f8f;
+}
+#logo{
+	height: 30px;
+}
+
+#logo1{
+	height: 35px;
+}
+#logo2{
+	height: 35px;
+}
+#logo3{
+	height: 35px;
+}
+
